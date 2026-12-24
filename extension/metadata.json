@@ -1,0 +1,8 @@
+{
+  "uuid": "live-wallpaper@local",
+  "name": "Live Wallpaper",
+  "description": "Видео в слое фона GNOME: под иконками, в обзоре и при смене рабочих столов. Останавливается, когда его не видно.",
+  "shell-version": ["51"],
+  "settings-schema": "org.gnome.shell.extensions.live-wallpaper-local",
+  "version-name": "1.0"
+}

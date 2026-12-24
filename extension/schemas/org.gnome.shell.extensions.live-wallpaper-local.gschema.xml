@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.live-wallpaper-local" path="/org/gnome/shell/extensions/live-wallpaper-local/">
+    <key name="video" type="s"><default>''</default><summary>Путь к видео</summary></key>
+    <key name="pause-on-battery" type="b"><default>true</default><summary>Останавливать при работе от батареи</summary></key>
+  </schema>
+</schemalist>
